@@ -1,0 +1,11 @@
+approved_at,approved_by,adjustment_id,previous_clause,clause,action,note
+2026-12-26 18:40:54,Demo Reviewer,ADJ-01,,h,new,"Sample review: calls read against Section 1.01, none changed"
+2026-12-26 18:40:54,Demo Reviewer,ADJ-02,,e,new,"Sample review: calls read against Section 1.01, none changed"
+2026-12-26 18:40:54,Demo Reviewer,ADJ-03,,g,new,"Sample review: calls read against Section 1.01, none changed"
+2026-12-26 18:40:54,Demo Reviewer,ADJ-04,,none,new,"Sample review: calls read against Section 1.01, none changed"
+2026-12-26 18:40:54,Demo Reviewer,ADJ-05,,g,new,"Sample review: calls read against Section 1.01, none changed"
+2026-12-26 18:40:54,Demo Reviewer,ADJ-06,,h,new,"Sample review: calls read against Section 1.01, none changed"
+2026-12-26 18:40:54,Demo Reviewer,ADJ-07,,h,new,"Sample review: calls read against Section 1.01, none changed"
+2026-12-26 18:40:54,Demo Reviewer,ADJ-08,,f,new,"Sample review: calls read against Section 1.01, none changed"
+2026-12-26 18:40:54,Demo Reviewer,ADJ-09,,pro_forma,new,"Sample review: calls read against Section 1.01, none changed"
+2026-12-26 18:40:54,Demo Reviewer,ADJ-10,,none,new,"Sample review: calls read against Section 1.01, none changed"

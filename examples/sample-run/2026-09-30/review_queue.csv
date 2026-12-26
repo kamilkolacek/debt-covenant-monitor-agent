@@ -1,0 +1,15 @@
+flag,item,detail,dollar_effect,action_needed
+FORECAST_BREACH,downside LEV,"LEV 3.46 against 3.25 at 2027-06-30, 2 quarter(s) in breach",3673061.54,Plan the fix with the CFO before the quarter closes
+FORECAST_BREACH,downside FCCR,"FCCR 1.17 against 1.25 at 2027-09-30, 1 quarter(s) in breach",2150015.38,Plan the fix with the CFO before the quarter closes
+ADDBACK_JUDGMENT,ADJ-10,"No clause fits, rejected (high): Content amortization (non-cash). Clause (d) adds back D&A ""but excluding amortization of content assets, which is an operating cost""; clause (e) cannot add it back either",88000000.00,Confirm the rejection with management
+CURE_NEEDED,downside,"Equity cure 3,673,062 at 2027-06-30, 2,150,015 at 2027-09-30; or debt paydown 11,937,450 at 2027-06-30, 6,987,550 at 2027-09-30",5823076.92,The cure decision and timing are the board's and the CFO's
+ADDBACK_JUDGMENT,ADJ-07,"Rated medium, clause h: Run-rate cost synergies from Northbeam, expected within 12 months. Clause (h) allows synergies ""projected in good faith to be realized within 12 months ... net of savings actually realized""; needs management support",3000000.00,Check the support behind the call
+PRO_FORMA,ADJ-09,"Northbeam Audio EBITDA before acquisition (Oct 1, 2025 to Jun 30, 2026)",2100000.00,Check the acquired company's statements behind the pro forma amount
+ADDBACK_JUDGMENT,ADJ-04,"No clause fits, rejected (high): Brand launch campaign for the ad-supported tier. No clause covers ordinary marketing; a launch campaign is not ""restructuring"" or ""business optimization"" under (h) nor a non-cash charge under (e)",1500000.00,Confirm the rejection with management
+ADDBACK_JUDGMENT,ADJ-05,"Rated medium, clause g: Kestrel Media acquisition advisory fees (closed Oct 1, 2026). Clause (g) covers deal costs ""whether or not consummated""; Kestrel closed after the test date, so confirm it is a Permitted Acquisition",900000.00,Check the support behind the call
+CAP_APPLIED,clause (h),"Restructuring and synergies 6,000,000.00 capped at 10% = 5,428,450.00",571550.00,Confirm the cap
+TIGHT,CAPEX,"Maximum Capital Expenditures: headroom 1.7%. Capex can rise 400,000 for the year before a breach",400000.00,Tell the CFO before the certificate goes out
+TIGHT,base LEV,Forecast headroom under 10% in 2 quarter(s); lowest 5.0% (3.09) at 2027-09-30,0.00,Watch it; tell the CFO
+TIGHT,downside LEV,Forecast headroom under 10% in 2 quarter(s); lowest 4.3% (3.35) at 2027-03-31,0.00,Watch it; tell the CFO
+TIGHT,downside ICR,Forecast headroom under 10% in 1 quarter(s); lowest 9.2% (3.28) at 2027-09-30,0.00,Watch it; tell the CFO
+TIGHT,downside FCCR,Forecast headroom under 10% in 1 quarter(s); lowest 3.8% (1.30) at 2027-06-30,0.00,Watch it; tell the CFO

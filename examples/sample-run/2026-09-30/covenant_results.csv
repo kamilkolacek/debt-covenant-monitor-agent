@@ -1,0 +1,6 @@
+test_date,covenant_id,name,section,actual,limit,comparator,status,headroom_pct,cushion,cushion_means,note
+2026-09-30,LEV,Maximum Total Net Leverage Ratio,7.11(a),3.0174,3.50,max,pass,13.8,8234378.57,"Adjusted EBITDA can fall 8,234,379, or net debt can rise 28,820,325, before a breach",
+2026-09-30,ICR,Minimum Interest Coverage Ratio,7.11(b),3.9537,3.00,min,pass,31.8,14404043.75,"Adjusted EBITDA can fall 14,404,044 before a breach",
+2026-09-30,FCCR,Minimum Fixed Charge Coverage Ratio,7.11(c),1.5369,1.25,min,pass,23.0,5696739.06,"Adjusted EBITDA can fall 5,696,739 before a breach",
+2026-09-30,LIQ,Minimum Liquidity,7.11(d),76000000.00,25000000.00,min,pass,204.0,51000000.00,"Liquidity can fall 51,000,000 before a breach",
+2026-09-30,CAPEX,Maximum Capital Expenditures,7.11(e),23600000.00,24000000.00,max,tight,1.7,400000.00,"Capex can rise 400,000 for the year before a breach","FY2026 projected: 19,000,000 spent to 2026-09-30 + 4,600,000 base forecast"
