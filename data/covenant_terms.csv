@@ -1,0 +1,8 @@
+covenant_id,name,section,numerator,denominator,comparator,threshold,effective_from,effective_to,test_frequency,curable
+LEV,Maximum Total Net Leverage Ratio,7.11(a),consolidated_total_net_debt,consolidated_adjusted_ebitda_ltm,max,3.50,2025-03-31,2027-03-31,quarterly,yes
+LEV,Maximum Total Net Leverage Ratio,7.11(a),consolidated_total_net_debt,consolidated_adjusted_ebitda_ltm,max,3.25,2027-06-30,2028-03-31,quarterly,yes
+LEV,Maximum Total Net Leverage Ratio,7.11(a),consolidated_total_net_debt,consolidated_adjusted_ebitda_ltm,max,3.00,2028-06-30,,quarterly,yes
+ICR,Minimum Interest Coverage Ratio,7.11(b),consolidated_adjusted_ebitda_ltm,consolidated_cash_interest_ltm,min,3.00,2025-03-31,,quarterly,no
+FCCR,Minimum Fixed Charge Coverage Ratio,7.11(c),ebitda_less_unfinanced_capex_cash_taxes_rp_ltm,fixed_charges_ltm,min,1.25,2025-03-31,,quarterly,yes
+LIQ,Minimum Liquidity,7.11(d),liquidity,,min,25000000,2025-03-31,,quarterly,no
+CAPEX,Maximum Capital Expenditures,7.11(e),capital_expenditures_fy,,max,22000000,2026-01-01,,annual,no

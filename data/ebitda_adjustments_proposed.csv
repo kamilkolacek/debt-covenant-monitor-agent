@@ -1,0 +1,11 @@
+adjustment_id,period_end,description,ledger_account,amount
+ADJ-01,2025-12-31,Severance for content operations reorganization,6000,1400000.00
+ADJ-02,2026-03-31,Write-down of two unreleased original titles (non-cash),5000,2000000.00
+ADJ-03,2026-06-30,Northbeam Audio acquisition legal and diligence fees,6500,1100000.00
+ADJ-04,2026-06-30,Brand launch campaign for the ad-supported tier,6200,1500000.00
+ADJ-05,2026-09-30,"Kestrel Media acquisition advisory fees (closed Oct 1, 2026)",6500,900000.00
+ADJ-06,2026-09-30,Northbeam integration costs,6000,1600000.00
+ADJ-07,2026-09-30,"Run-rate cost synergies from Northbeam, expected within 12 months",n/a,3000000.00
+ADJ-08,2026-09-30,Gain on sale of studio equipment,7100,-800000.00
+ADJ-09,2026-09-30,"Northbeam Audio EBITDA before acquisition (Oct 1, 2025 to Jun 30, 2026)",n/a,2100000.00
+ADJ-10,2026-09-30,Content amortization (non-cash),5000,88000000.00

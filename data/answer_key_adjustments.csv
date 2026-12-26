@@ -1,0 +1,11 @@
+adjustment_id,right_call,bucket,reason
+ADJ-01,allow,capped,"Restructuring and severance, inside the capped bucket"
+ADJ-02,allow,non_cash,"Non-cash impairment charge, clause (e)"
+ADJ-03,allow,transaction,"Transaction costs for a Permitted Acquisition, clause (g)"
+ADJ-04,reject,none,Ordinary marketing; no clause permits it
+ADJ-05,allow,transaction,"Transaction costs for a Permitted Acquisition, clause (g)"
+ADJ-06,allow,capped,"Integration costs, inside the capped bucket"
+ADJ-07,allow,capped,"Projected synergies, inside the capped bucket; the cap trims the bucket"
+ADJ-08,allow,gain,"Non-recurring gain must be deducted, clause (f)"
+ADJ-09,allow,pro_forma,Pro forma EBITDA of an acquired business for the part of the test period before closing
+ADJ-10,reject,none,Content amortization is an operating cost under the definition; only clause (d) D&A is added back
