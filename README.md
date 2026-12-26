@@ -187,6 +187,12 @@ The trial balance uses the same chart as [coa-mapping-agent](https://github.com/
 
 ---
 
+## Client docs
+
+[`client docs/`](client%20docs/) holds consulting materials built from the sample run, each as a PDF: an executive memo to the CFO, a controls and risk memo, a board presentation, a two-page covenant dashboard, a client pitch deck with a 4-week pilot, and an overview and instructions guide. The decks are also editable PowerPoint.
+
+---
+
 ## Repo layout
 
 ```
@@ -206,6 +212,7 @@ covenant_monitor/                  the Python package
   __main__.py                      command line: python3 -m covenant_monitor
 data/                              synthetic inputs and the answer keys
 examples/sample-run/               saved Claude calls, the approval, and a full run for Sep 30, 2026
+client docs/                       memos, board presentation, dashboard, pitch deck and guide, as PDFs
 tools/                             the scripts that built the sample data and answer keys
 tests/                             unittest tests, one file per build stage
 ```
