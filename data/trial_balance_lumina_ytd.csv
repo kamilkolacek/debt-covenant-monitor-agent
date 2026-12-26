@@ -1,0 +1,330 @@
+entity_id,entity_name,period_end,currency,account_id,account_name,debit,credit
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,1000,Cash and cash equivalents,35000000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,1100,Accounts receivable,18720000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,1150,Allowance for doubtful accounts,0.00,624000.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,1200,Unbilled receivables,2600000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,1300,Prepaid expenses,3100000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,1350,Other current assets,1200000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,1400,Content assets,212000000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,1500,Property and equipment,50000000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,1550,Accumulated depreciation,0.00,15540000.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,1600,Intangible assets,21000000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,1650,Accumulated amortization,0.00,6660000.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,1700,Goodwill,129000000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,1800,Operating lease right-of-use assets,14000000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,1900,Other non-current assets,2100000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,2000,Accounts payable,0.00,7800000.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,2100,Accrued expenses,0.00,4680000.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,2150,Accrued payroll and benefits,0.00,3120000.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,2200,Deferred revenue,0.00,17160000.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,2300,Sales tax payable,0.00,1900000.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,2350,Income taxes payable,0.00,1200000.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,2400,Content liabilities,0.00,11440000.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,2500,Operating lease liabilities,0.00,15000000.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,2600,Long-term debt,0.00,200750000.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,3000,Paid-in capital,0.00,165000000.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,3100,Retained earnings,0.00,61250000.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,2700,Other liabilities,26262740.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,4000,Subscription revenue,0.00,32240000.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,4100,Advertising revenue,0.00,14560000.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,4200,Licensing revenue,0.00,4160000.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,4900,Other revenue,0.00,1040000.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,5000,Content costs and royalties,20020000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,5100,Hosting and delivery,3120000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,5200,Payment processing fees,1300000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,6000,Salaries and wages,7280000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,6050,Payroll taxes and benefits,1560000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,6100,Stock-based compensation,1800000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,6200,Marketing and advertising,3640000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,6300,Software and subscriptions,1040000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,6400,Rent and facilities,780000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,6500,Professional fees,624000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,6600,Travel and entertainment,312000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,6700,Depreciation and amortization,2200000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,6800,Bad debt expense,208000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,6900,Other operating expenses,520000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,7000,Interest expense,3984500.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,7100,"Other income and expense, net",0.00,150000.00
+LUM,Lumina Streaming Co. (consolidated),2025-03-31,USD,8000,Income tax expense,902760.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,1000,Cash and cash equivalents,33000000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,1100,Accounts receivable,19620000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,1150,Allowance for doubtful accounts,0.00,654000.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,1200,Unbilled receivables,2725000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,1300,Prepaid expenses,3150000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,1350,Other current assets,1200000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,1400,Content assets,215000000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,1500,Property and equipment,54200000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,1550,Accumulated depreciation,0.00,17122000.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,1600,Intangible assets,21000000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,1650,Accumulated amortization,0.00,7338000.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,1700,Goodwill,129000000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,1800,Operating lease right-of-use assets,13700000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,1900,Other non-current assets,2100000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,2000,Accounts payable,0.00,8175000.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,2100,Accrued expenses,0.00,4905000.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,2150,Accrued payroll and benefits,0.00,3270000.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,2200,Deferred revenue,0.00,17985000.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,2300,Sales tax payable,0.00,1900000.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,2350,Income taxes payable,0.00,1200000.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,2400,Content liabilities,0.00,11990000.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,2500,Operating lease liabilities,0.00,14700000.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,2600,Long-term debt,0.00,197612500.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,3000,Paid-in capital,0.00,165000000.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,3100,Retained earnings,0.00,61250000.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,2700,Other liabilities,24507031.87,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,4000,Subscription revenue,0.00,66030000.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,4100,Advertising revenue,0.00,29820000.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,4200,Licensing revenue,0.00,8520000.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,4900,Other revenue,0.00,2130000.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,5000,Content costs and royalties,41002500.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,5100,Hosting and delivery,6390000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,5200,Payment processing fees,2662500.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,6000,Salaries and wages,14910000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,6050,Payroll taxes and benefits,3195000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,6100,Stock-based compensation,3650000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,6200,Marketing and advertising,7455000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,6300,Software and subscriptions,2130000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,6400,Rent and facilities,1597500.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,6500,Professional fees,1278000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,6600,Travel and entertainment,639000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,6700,Depreciation and amortization,4460000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,6800,Bad debt expense,426000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,6900,Other operating expenses,1065000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,7000,Interest expense,7912484.38,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,7100,"Other income and expense, net",0.00,300000.00
+LUM,Lumina Streaming Co. (consolidated),2025-06-30,USD,8000,Income tax expense,1926483.75,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,1000,Cash and cash equivalents,37000000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,1100,Accounts receivable,20520000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,1150,Allowance for doubtful accounts,0.00,684000.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,1200,Unbilled receivables,2850000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,1300,Prepaid expenses,3200000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,1350,Other current assets,1200000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,1400,Content assets,218000000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,1500,Property and equipment,58000000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,1550,Accumulated depreciation,0.00,18746000.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,1600,Intangible assets,21000000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,1650,Accumulated amortization,0.00,8034000.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,1700,Goodwill,129000000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,1800,Operating lease right-of-use assets,13400000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,1900,Other non-current assets,2100000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,2000,Accounts payable,0.00,8550000.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,2100,Accrued expenses,0.00,5130000.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,2150,Accrued payroll and benefits,0.00,3420000.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,2200,Deferred revenue,0.00,18810000.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,2300,Sales tax payable,0.00,1900000.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,2350,Income taxes payable,0.00,1200000.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,2400,Content liabilities,0.00,12540000.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,2500,Operating lease liabilities,0.00,14400000.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,2600,Long-term debt,0.00,194475000.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,3000,Paid-in capital,0.00,165000000.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,3100,Retained earnings,0.00,61250000.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,2700,Other liabilities,17594375.62,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,4000,Subscription revenue,0.00,101370000.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,4100,Advertising revenue,0.00,45780000.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,4200,Licensing revenue,0.00,13080000.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,4900,Other revenue,0.00,3270000.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,5000,Content costs and royalties,62947500.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,5100,Hosting and delivery,9810000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,5200,Payment processing fees,4087500.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,6000,Salaries and wages,22890000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,6050,Payroll taxes and benefits,4905000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,6100,Stock-based compensation,5550000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,6200,Marketing and advertising,11445000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,6300,Software and subscriptions,3270000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,6400,Rent and facilities,2452500.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,6500,Professional fees,1962000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,6600,Travel and entertainment,981000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,6700,Depreciation and amortization,6780000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,6800,Bad debt expense,654000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,6900,Other operating expenses,1635000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,7000,Interest expense,11783953.13,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,7100,"Other income and expense, net",0.00,450000.00
+LUM,Lumina Streaming Co. (consolidated),2025-09-30,USD,8000,Income tax expense,3071171.25,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,1000,Cash and cash equivalents,40000000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,1100,Accounts receivable,21960000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,1150,Allowance for doubtful accounts,0.00,732000.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,1200,Unbilled receivables,3050000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,1300,Prepaid expenses,3250000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,1350,Other current assets,1200000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,1400,Content assets,221000000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,1500,Property and equipment,62000000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,1550,Accumulated depreciation,0.00,20412000.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,1600,Intangible assets,21000000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,1650,Accumulated amortization,0.00,8748000.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,1700,Goodwill,129000000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,1800,Operating lease right-of-use assets,13100000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,1900,Other non-current assets,2100000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,2000,Accounts payable,0.00,9150000.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,2100,Accrued expenses,0.00,5490000.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,2150,Accrued payroll and benefits,0.00,3660000.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,2200,Deferred revenue,0.00,20130000.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,2300,Sales tax payable,0.00,1900000.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,2350,Income taxes payable,0.00,1200000.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,2400,Content liabilities,0.00,13420000.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,2500,Operating lease liabilities,0.00,14100000.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,2600,Long-term debt,0.00,193337500.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,3000,Paid-in capital,0.00,165000000.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,3100,Retained earnings,0.00,61250000.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,2700,Other liabilities,13766961.25,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,4000,Subscription revenue,0.00,139190000.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,4100,Advertising revenue,0.00,62860000.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,4200,Licensing revenue,0.00,17960000.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,4900,Other revenue,0.00,4490000.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,5000,Content costs and royalties,86432500.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,5100,Hosting and delivery,13470000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,5200,Payment processing fees,5612500.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,6000,Salaries and wages,32830000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,6050,Payroll taxes and benefits,6735000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,6100,Stock-based compensation,7500000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,6200,Marketing and advertising,15715000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,6300,Software and subscriptions,4490000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,6400,Rent and facilities,3367500.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,6500,Professional fees,2694000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,6600,Travel and entertainment,1347000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,6700,Depreciation and amortization,9160000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,6800,Bad debt expense,898000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,6900,Other operating expenses,2245000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,7000,Interest expense,15633156.25,0.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,7100,"Other income and expense, net",0.00,600000.00
+LUM,Lumina Streaming Co. (consolidated),2025-12-31,USD,8000,Income tax expense,4072882.50,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,1000,Cash and cash equivalents,34000000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,1100,Accounts receivable,21600000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,1150,Allowance for doubtful accounts,0.00,720000.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,1200,Unbilled receivables,3000000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,1300,Prepaid expenses,3300000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,1350,Other current assets,1200000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,1400,Content assets,224000000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,1500,Property and equipment,67600000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,1550,Accumulated depreciation,0.00,22120000.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,1600,Intangible assets,21000000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,1650,Accumulated amortization,0.00,9480000.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,1700,Goodwill,129000000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,1800,Operating lease right-of-use assets,12800000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,1900,Other non-current assets,2100000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,2000,Accounts payable,0.00,9000000.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,2100,Accrued expenses,0.00,5400000.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,2150,Accrued payroll and benefits,0.00,3600000.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,2200,Deferred revenue,0.00,19800000.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,2300,Sales tax payable,0.00,1900000.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,2350,Income taxes payable,0.00,1200000.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,2400,Content liabilities,0.00,13200000.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,2500,Operating lease liabilities,0.00,13800000.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,2600,Long-term debt,0.00,190200000.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,3000,Paid-in capital,0.00,165000000.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,3100,Retained earnings,0.00,74147461.25
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,2700,Other liabilities,12473418.75,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,4000,Subscription revenue,0.00,37200000.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,4100,Advertising revenue,0.00,16800000.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,4200,Licensing revenue,0.00,4800000.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,4900,Other revenue,0.00,1200000.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,5000,Content costs and royalties,25100000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,5100,Hosting and delivery,3600000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,5200,Payment processing fees,1500000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,6000,Salaries and wages,8400000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,6050,Payroll taxes and benefits,1800000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,6100,Stock-based compensation,2000000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,6200,Marketing and advertising,4200000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,6300,Software and subscriptions,1200000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,6400,Rent and facilities,900000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,6500,Professional fees,720000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,6600,Travel and entertainment,360000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,6700,Depreciation and amortization,2440000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,6800,Bad debt expense,240000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,6900,Other operating expenses,600000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,7000,Interest expense,3792687.50,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,7100,"Other income and expense, net",0.00,150000.00
+LUM,Lumina Streaming Co. (consolidated),2026-03-31,USD,8000,Income tax expense,791355.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,1000,Cash and cash equivalents,28000000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,1100,Accounts receivable,22500000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,1150,Allowance for doubtful accounts,0.00,750000.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,1200,Unbilled receivables,3125000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,1300,Prepaid expenses,3350000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,1350,Other current assets,1200000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,1400,Content assets,227000000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,1500,Property and equipment,73900000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,1550,Accumulated depreciation,0.00,23870000.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,1600,Intangible assets,21000000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,1650,Accumulated amortization,0.00,10230000.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,1700,Goodwill,129000000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,1800,Operating lease right-of-use assets,12500000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,1900,Other non-current assets,2100000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,2000,Accounts payable,0.00,9375000.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,2100,Accrued expenses,0.00,5625000.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,2150,Accrued payroll and benefits,0.00,3750000.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,2200,Deferred revenue,0.00,20625000.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,2300,Sales tax payable,0.00,1900000.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,2350,Income taxes payable,0.00,1200000.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,2400,Content liabilities,0.00,13750000.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,2500,Operating lease liabilities,0.00,13500000.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,2600,Long-term debt,0.00,197062500.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,3000,Paid-in capital,0.00,165000000.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,3100,Retained earnings,0.00,74147461.25
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,2700,Other liabilities,21918778.12,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,4000,Subscription revenue,0.00,75950000.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,4100,Advertising revenue,0.00,34300000.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,4200,Licensing revenue,0.00,9800000.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,4900,Other revenue,0.00,2450000.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,5000,Content costs and royalties,49162500.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,5100,Hosting and delivery,7350000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,5200,Payment processing fees,3062500.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,6000,Salaries and wages,17150000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,6050,Payroll taxes and benefits,3675000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,6100,Stock-based compensation,4050000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,6200,Marketing and advertising,10075000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,6300,Software and subscriptions,2450000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,6400,Rent and facilities,1837500.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,6500,Professional fees,2570000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,6600,Travel and entertainment,735000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,6700,Depreciation and amortization,4940000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,6800,Bad debt expense,490000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,6900,Other operating expenses,1225000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,7000,Interest expense,7700109.38,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,7100,"Other income and expense, net",0.00,300000.00
+LUM,Lumina Streaming Co. (consolidated),2026-06-30,USD,8000,Income tax expense,1518573.75,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,1000,Cash and cash equivalents,26500000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,1100,Accounts receivable,24480000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,1150,Allowance for doubtful accounts,0.00,816000.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,1200,Unbilled receivables,3400000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,1300,Prepaid expenses,3400000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,1350,Other current assets,1200000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,1400,Content assets,231250000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,1500,Property and equipment,81000000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,1550,Accumulated depreciation,0.00,25662000.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,1600,Intangible assets,25000000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,1650,Accumulated amortization,0.00,10998000.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,1700,Goodwill,138500000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,1800,Operating lease right-of-use assets,12200000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,1900,Other non-current assets,2100000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,2000,Accounts payable,0.00,10200000.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,2100,Accrued expenses,0.00,6120000.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,2150,Accrued payroll and benefits,0.00,4080000.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,2200,Deferred revenue,0.00,22440000.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,2300,Sales tax payable,0.00,1900000.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,2350,Income taxes payable,0.00,1200000.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,2400,Content liabilities,0.00,14960000.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,2500,Operating lease liabilities,0.00,13200000.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,2600,Long-term debt,0.00,199925000.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,3000,Paid-in capital,0.00,165000000.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,3100,Retained earnings,0.00,74147461.25
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,2700,Other liabilities,10227539.37,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,4000,Subscription revenue,0.00,118110000.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,4100,Advertising revenue,0.00,53340000.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,4200,Licensing revenue,0.00,15240000.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,4900,Other revenue,0.00,3810000.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,5000,Content costs and royalties,75342500.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,5100,Hosting and delivery,11430000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,5200,Payment processing fees,4762500.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,6000,Salaries and wages,28270000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,6050,Payroll taxes and benefits,5715000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,6100,Stock-based compensation,6150000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,6200,Marketing and advertising,14835000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,6300,Software and subscriptions,3810000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,6400,Rent and facilities,2857500.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,6500,Professional fees,4286000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,6600,Travel and entertainment,1143000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,6700,Depreciation and amortization,7500000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,6800,Bad debt expense,762000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,6900,Other operating expenses,1905000.00,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,7000,Interest expense,11653765.63,0.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,7100,"Other income and expense, net",0.00,1250000.00
+LUM,Lumina Streaming Co. (consolidated),2026-09-30,USD,8000,Income tax expense,2718656.25,0.00
