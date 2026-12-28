@@ -197,6 +197,7 @@ The trial balance uses the same chart as [coa-mapping-agent](https://github.com/
 
 ```
 CLAUDE.md                          agent instructions and hard rules
+INSTRUCTIONS.md                    step-by-step guide to running it
 HUMAN_IN_THE_LOOP.md               who decides what, the review queue, approvals
 SECURITY.md                        how to report a problem, and how the agent handles data
 .claude/commands/addback-review.md the /addback-review judgment step
