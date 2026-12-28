@@ -193,6 +193,12 @@ The trial balance uses the same chart as [coa-mapping-agent](https://github.com/
 
 ---
 
+## Media
+
+[`media/Debt Covenant Monitor Overview Video.mp4`](media/Debt%20Covenant%20Monitor%20Overview%20Video.mp4) is a 30-second overview of the agent on the sample data: the tie-out, the covenant tests at Sep 30, 2026, the add-back review, the forecast that finds the downside breach at Jun 30, 2027, and the draft compliance certificate. 1080p with an original score.
+
+---
+
 ## Repo layout
 
 ```
@@ -213,6 +219,7 @@ covenant_monitor/                  the Python package
 data/                              synthetic inputs and the answer keys
 examples/sample-run/               saved Claude calls, the approval, and a full run for Sep 30, 2026
 client docs/                       memos, board presentation, dashboard, pitch deck and guide, as PDFs
+media/                             a 30-second overview video
 tools/                             the scripts that built the sample data and answer keys
 tests/                             unittest tests, one file per build stage
 ```
