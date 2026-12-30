@@ -10,6 +10,10 @@ Part of a series of finance agents. All data is synthetic, for the fictional **L
 
 > Python does the math. Claude does the judgment. A person approves every add-back and signs the certificate. Nothing is sent to a lender.
 
+## Watch it run
+
+[**Debt Covenant Monitor Step-by-Step Video**](media/Debt%20Covenant%20Monitor%20Step-by-Step%20Video.mp4) (narrated, 2 min 14 s): one Sep 30, 2026 test, step by step, from the terms check and tie-out through the add-back review, Adjusted EBITDA, the five covenant tests and the forecast that finds the downside breach, to the draft certificate. The screens are generic mock-ups of the repo's sample data, and the voice is Kokoro, an open-source text-to-speech model (Apache 2.0). For a quick look, the [30-second overview](media/Debt%20Covenant%20Monitor%20Overview%20Video.mp4) has music and no narration.
+
 ---
 
 ## The problem
@@ -195,6 +199,8 @@ The trial balance uses the same chart as [coa-mapping-agent](https://github.com/
 
 ## Media
 
+[`media/Debt Covenant Monitor Step-by-Step Video.mp4`](media/Debt%20Covenant%20Monitor%20Step-by-Step%20Video.mp4) is a narrated, 2 min 14 s walkthrough of the same run, one step at a time, with subtitles. Its screens are generic mock-ups of the sample data, its figures come from a fresh run of the code (`python3 -m covenant_monitor 2026-09-30 --approved examples/sample-run/approved_adjustments.csv`), and the voice is Kokoro (Apache 2.0) over an original music bed.
+
 [`media/Debt Covenant Monitor Overview Video.mp4`](media/Debt%20Covenant%20Monitor%20Overview%20Video.mp4) is a 30-second overview of the agent on the sample data: the tie-out, the covenant tests at Sep 30, 2026, the add-back review, the forecast that finds the downside breach at Jun 30, 2027, and the draft compliance certificate. 1080p with an original score.
 
 ---
@@ -220,7 +226,7 @@ covenant_monitor/                  the Python package
 data/                              synthetic inputs and the answer keys
 examples/sample-run/               saved Claude calls, the approval, and a full run for Sep 30, 2026
 client docs/                       memos, board presentation, dashboard, pitch deck and guide, as PDFs
-media/                             a 30-second overview video
+media/                             a narrated step-by-step video and a 30-second overview
 tools/                             the scripts that built the sample data and answer keys
 tests/                             unittest tests, one file per build stage
 ```
